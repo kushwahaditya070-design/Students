@@ -1,0 +1,3 @@
+Student-life photographs are embedded from the Unsplash image CDN in templates/index.html.
+They are real hosted photographic images; the app requires an internet connection to display them.
+The photo source URLs are kept in the HTML so they can be replaced with locally licensed image files later.
